@@ -1,0 +1,19 @@
+# Arquivos de place/model locais (o place oficial vive na nuvem do Roblox)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm
+*.rbxmx
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+sourcemap.json
+
+# ConfiguraÃ§Ãµes locais do Claude Code (podem ter dados pessoais)
+.claude/settings.local.json
+
+# Saída gerada do sincronizador
+.sync/
